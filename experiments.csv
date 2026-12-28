@@ -1,0 +1,5 @@
+run,model,img_size,aug,epochs,lr,val_acc,train_min,gpu
+baseline_256_safe_e30,baseline,256,safe,30,0.001,0.8775,2.1,NVIDIA GeForce RTX 5060 Ti
+resnet18_384_safe_e30,resnet18,384,safe,30,0.0003,0.996,5.6,NVIDIA GeForce RTX 5060 Ti
+efficientnet_b0_384_safe_e30,efficientnet_b0,384,safe,30,0.0003,0.998,8.6,NVIDIA GeForce RTX 5060 Ti
+resnet18_384_rot90_e30,resnet18,384,rot90,30,0.0003,0.998,5.5,NVIDIA GeForce RTX 5060 Ti
